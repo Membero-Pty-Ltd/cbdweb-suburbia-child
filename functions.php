@@ -25,3 +25,8 @@ function code_shortcode( $atts, $content = null ) {
 	return '<span class="code">' . $content . '</span>';
 }
 add_shortcode( 'code', 'code_shortcode' );
+
+function xyz_filter_wp_mail_from($email){
+return "support@cbdweb.net";
+}
+add_filter("wp_mail_from", "xyz_filter_wp_mail_from");
